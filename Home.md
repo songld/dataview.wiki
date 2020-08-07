@@ -39,6 +39,7 @@ https://fenx.9zdata.com （可免费注册试用）
 ## 帮助文档
 https://www.yuque.com/books/share/57549c45-ea6e-443d-84d6-741e3f25cb15
 ## 联系我们
-使用过程中如遇到使用问题，可通过微信联系我们
+使用过程中如遇到使用问题，可通过官网联系我们
+
 
 

@@ -14,6 +14,7 @@ https://fenx.9zdata.com （可免费注册试用）
 ![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene4.png)
 ### 随时随地可预览的手机报告
 分形可视化可以构建手机端使用的报告，一键分享，随时随地查看报告。
+<img style="display: block; margin: 0 auto;" src="https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene5.png" alt="" />
 ![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene5.png)
 ### 可分享可交互的门户
 分形可视化可帮助用户构建数据门户，分享演示数据价值，也支持设置密码访问，充分保证数据安全。

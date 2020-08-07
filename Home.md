@@ -8,21 +8,18 @@ https://fenx.9zdata.com （可免费注册试用）
 ## 产品特性
 ### 可交互可集成的仪表盘
 分形可视化可将系统内配置的仪表盘通过插码集成在项目环境中，省去项目图表定制开发，通过token进行登录验证、数据权限、功能权限交互，保障项目安全。
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/yxr1.png)
 ### 实时播报式大屏
 融合多数据库的数据，打破数据孤岛，实时监控所有数据。丰富的大屏模板，1个小时搭建设计师水准的数据大屏。
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene4.png)
 ### 随时随地可预览的手机报告
 分形可视化可以构建手机端使用的报告，一键分享，随时随地查看报告。
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene5.png)
 ### 可分享可交互的门户
 分形可视化可帮助用户构建数据门户，分享演示数据价值，也支持设置密码访问，充分保证数据安全。
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene3.png)
+
 ### 丰富的模板，开箱即用
 系统内置了多个行业模板，满足用户开箱即用的需求。  
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene2.png)
+
 可通过内置的模板，快速构建行业/场景化数据分析。
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/scene1.png)
+
 ### 更多功能，等你发现
 * 云端配置 ：无需安装软件，打开网站，登录系统即可使用。
 * 权限控制与集成方便灵活 ：无需同步系统用户信息,可通过接口实时与系统交互，灵活进行数据、功能权限控制。
@@ -32,10 +29,6 @@ https://fenx.9zdata.com （可免费注册试用）
 * 配置简单 ：新用户初次使用，只需三步，就可以看到配置的图表，上手容易。
 * 插码简单、方便 ：只需一段js代码，即可把仪表盘插入到您的系统中， 无需iframe嵌入。
 * 灵活的仪表盘二次开发 ：可自由修改仪表盘样式、元素、甚至可以获取图表数据做自定义渲染。
-## 使用场景
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/desc1.png)
-## 功能架构
-![](https://fenx.9zdata.com/visualbipublic/img/dataview_desc/desc2.png)
 ## 帮助文档
 https://www.yuque.com/books/share/57549c45-ea6e-443d-84d6-741e3f25cb15
 ## 联系我们
